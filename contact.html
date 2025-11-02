@@ -28,7 +28,12 @@
                 </svg>
                 <div class="notification-badge">3</div>
             </div>
-            <div class="user-avatar">U</div>
+            <div class="user-dropdown">
+                <div class="user-avatar" onclick="toggleUserDropdown()" id="userAvatar">U</div>
+                <div class="dropdown-menu" id="userDropdownMenu">
+                    <button onclick="logout()">Logout</button>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -198,6 +203,33 @@
             
             // Reset form
             form.reset();
+        }
+    </script>
+    <script>
+        if (!localStorage.getItem('userLoggedIn')) {
+            window.location.href = 'login.html';
+        }
+        window.onload = function() {
+            const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+            if (currentUser) {
+                document.getElementById('userAvatar').textContent = currentUser.fullName.charAt(0).toUpperCase();
+            }
+        };
+        function toggleUserDropdown() {
+            document.getElementById('userDropdownMenu').classList.toggle('show');
+        }
+        function logout() {
+            localStorage.removeItem('userLoggedIn');
+            localStorage.removeItem('currentUser');
+            window.location.href = 'login.html';
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.user-avatar')) {
+                const dropdown = document.getElementById('userDropdownMenu');
+                if (dropdown.classList.contains('show')) {
+                    dropdown.classList.remove('show');
+                }
+            }
         }
     </script>
 </body>

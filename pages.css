@@ -1,9 +1,6 @@
-/* Page Container */
 .page-container {
     min-height: calc(100vh - 80px);
 }
-
-/* Page Hero */
 .page-hero {
     background: linear-gradient(135deg, #2d7a6e 0%, #7cb342 50%, #2196f3 100%);
     color: white;
@@ -40,15 +37,11 @@
     position: relative;
     z-index: 1;
 }
-
-/* Page Content */
 .page-content {
     max-width: 1200px;
     margin: 0 auto;
     padding: 4rem 2rem;
 }
-
-/* About Page Styles */
 .about-section {
     margin-bottom: 4rem;
 }
@@ -87,8 +80,6 @@
     align-items: center;
     justify-content: center;
 }
-
-/* Stats Section */
 .stats-section {
     background: #f9fafb;
     padding: 3rem;
@@ -128,8 +119,6 @@
     color: #666;
     font-size: 1rem;
 }
-
-/* Values Section */
 .values-section {
     margin-bottom: 4rem;
 }
@@ -173,8 +162,6 @@
     color: #666;
     line-height: 1.6;
 }
-
-/* Timeline/Process */
 .process-timeline {
     display: flex;
     align-items: center;
@@ -215,8 +202,6 @@
 .timeline-item:last-child .timeline-arrow {
     display: none;
 }
-
-/* Services Page */
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -273,8 +258,6 @@
 .service-features li:last-child {
     border-bottom: none;
 }
-
-/* How It Works Section */
 .how-it-works {
     background: #f9fafb;
     padding: 3rem;
@@ -331,8 +314,6 @@
     font-size: 2rem;
     color: #2d7a6e;
 }
-
-/* CTA Section */
 .cta-section {
     text-align: center;
     padding: 4rem 2rem;
